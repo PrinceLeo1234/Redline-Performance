@@ -1,0 +1,149 @@
+[
+  {
+    "id": "0",
+    "category": "Cosmetics",
+    "name": "Extras",
+    "price": 300,
+    "max": 999
+  },
+  {
+    "id": "1",
+    "category": "Cosmetics",
+    "name": "Respray",
+    "price": 400,
+    "max": 999
+  },
+  {
+    "id": "2",
+    "category": "Cosmetics",
+    "name": "Light Controller",
+    "price": 400,
+    "max": 999
+  },
+  {
+    "id": "3",
+    "category": "Cosmetics",
+    "name": "Vehicle Wheel",
+    "price": 400,
+    "max": 999
+  },
+  {
+    "id": "4",
+    "category": "Cosmetics",
+    "name": "Tire Smoke",
+    "price": 400,
+    "max": 999
+  },
+  {
+    "id": "5",
+    "category": "Cosmetics",
+    "name": "Cosmetic Parts",
+    "price": 500,
+    "max": 999
+  },
+  {
+    "id": "6",
+    "category": "Cosmetics",
+    "name": "Stancer Kit",
+    "price": 500,
+    "max": 999
+  },
+  {
+    "id": "7",
+    "category": "Cosmetics",
+    "name": "Performance Part",
+    "price": 600,
+    "max": 999
+  },
+  {
+    "id": "8",
+    "category": "After Market",
+    "name": "Tires (Slicks, etc)",
+    "price": 2000,
+    "max": 999
+  },
+  {
+    "id": "9",
+    "category": "After Market",
+    "name": "Drift Kit",
+    "price": 2000,
+    "max": 999
+  },
+  {
+    "id": "10",
+    "category": "After Market",
+    "name": "Ceramic Brake",
+    "price": 3000,
+    "max": 999
+  },
+  {
+    "id": "11",
+    "category": "After Market",
+    "name": "DriveTrains (AWD, etc)",
+    "price": 3000,
+    "max": 999
+  },
+  {
+    "id": "12",
+    "category": "After Market",
+    "name": "Turbo Charger",
+    "price": 4000,
+    "max": 999
+  },
+  {
+    "id": "13",
+    "category": "After Market",
+    "name": "V8, V6, i4 Engine",
+    "price": 10000,
+    "max": 999
+  },
+  {
+    "id": "14",
+    "category": "After Market",
+    "name": "V12 Engine",
+    "price": 12000,
+    "max": 999
+  },
+  {
+    "id": "15",
+    "category": "After Market",
+    "name": "Full Upgrade (Not the new engines)",
+    "price": 14000,
+    "max": 999
+  },
+  {
+    "id": "16",
+    "category": "After Market",
+    "name": "All the new engines",
+    "price": 17000,
+    "max": 999
+  },
+  {
+    "id": "17",
+    "category": "Misc",
+    "name": "Full Service (Car/Bike)",
+    "price": 4000,
+    "max": 999
+  },
+  {
+    "id": "18",
+    "category": "Kits",
+    "name": "Repair Kit",
+    "price": 400,
+    "max": 5
+  },
+  {
+    "id": "19",
+    "category": "Kits",
+    "name": "Cleaning Kit",
+    "price": 200,
+    "max": 5
+  },
+  {
+    "id": "20",
+    "category": "Kits",
+    "name": "Anti Lag",
+    "price": 3000,
+    "max": 999
+  }
+]
